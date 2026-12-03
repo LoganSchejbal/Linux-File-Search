@@ -9,4 +9,4 @@ To Compile, Run
 ```g++ find.cpp -o find```
 
 To Run,
-```find.exe [fileName]
+```find.exe [fileName]```
